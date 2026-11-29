@@ -6,7 +6,7 @@ End-to-end RAG pipeline:
     user query ──► embedder ──► similarity_search ──► retrieve_context
                                                          │
                                                          ▼
-                                   generate_response_with_claude()
+                                   generate_response_with_claude() 
 """
 from __future__ import annotations
 
