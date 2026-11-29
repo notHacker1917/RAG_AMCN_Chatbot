@@ -6,7 +6,7 @@ similarity given L2-normalised vectors. Metadata is persisted next to
 the index in a pickle file.
 
 This is intentionally simple and easy to swap for an HNSW / IVF index
-once the corpus grows.
+once the corpus grows. 
 """
 from __future__ import annotations
 
