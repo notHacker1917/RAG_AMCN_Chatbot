@@ -7,7 +7,7 @@ from __future__ import annotations
 from textwrap import dedent
 from typing import Tuple
 
-SYSTEM_PROMPT = dedent(
+SYSTEM_PROMPT = dedent( 
     """
     You are NotesRAG, an academic study assistant. You answer the
     student's question using ONLY the context provided between the
