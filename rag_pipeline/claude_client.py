@@ -9,7 +9,7 @@ from __future__ import annotations
 from typing import List, Sequence
 
 from tenacity import (
-    retry,
+    retry, 
     retry_if_exception_type,
     stop_after_attempt,
     wait_exponential,
