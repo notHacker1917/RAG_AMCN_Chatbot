@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import os
 import tempfile
-
+ 
 import pytest
 
 # Use an in-memory SQLite DB and disable Claude/embedding calls in tests.
