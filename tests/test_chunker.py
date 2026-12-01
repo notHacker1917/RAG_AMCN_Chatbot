@@ -4,7 +4,7 @@ from rag_pipeline.chunker import chunk_text
 
 def test_basic_chunking_produces_overlap():
     text = ("This is sentence one. " * 80).strip()
-    chunks = chunk_text(text, chunk_size=100, chunk_overlap=20)
+    chunks = chunk_text(text, chunk_size=100, chunk_overlap=20) 
     assert len(chunks) > 1
     # Overlap: tail of chunk i should appear in head of chunk i+1
     for a, b in zip(chunks, chunks[1:]):
