@@ -3,7 +3,7 @@ def test_health(client):
     assert resp.status_code == 200
     body = resp.get_json()
     assert body["status"] == "ok"
-
+ 
 
 def test_index_lists_endpoints(client):
     resp = client.get("/")
