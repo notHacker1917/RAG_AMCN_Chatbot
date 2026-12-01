@@ -5,7 +5,7 @@ from database.repository import (
     create_source,
     get_or_create_subject,
     get_or_create_subtopic,
-    get_or_create_topic,
+    get_or_create_topic, 
     get_or_create_unit,
 )
 from database.session import get_session, init_db
