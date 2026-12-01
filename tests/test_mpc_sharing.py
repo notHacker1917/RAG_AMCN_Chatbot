@@ -3,7 +3,7 @@ import numpy as np
 
 from mpc_module.secret_sharing import (
     additive_share,
-    reconstruct,
+    reconstruct, 
     reconstruct_vector,
     share_vector,
 )
