@@ -4,7 +4,7 @@ PDF loader with Tesseract OCR fallback for scanned / handwritten PDFs.
 Behaviour
 ---------
 * For each page we first try `pdfplumber.extract_text()` (or PyMuPDF
-  as a fallback).
+  as a fallback). 
 * If `content_type == "handwritten"` we skip straight to OCR.
 * If a page produces a suspiciously small amount of text (likely a
   scanned image) AND `ocr_when_empty=True`, we render the page via
