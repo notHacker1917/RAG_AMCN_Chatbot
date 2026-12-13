@@ -4,7 +4,7 @@ Ingestion pipeline orchestrator.
 Routes a source (file or URL) through the appropriate loader, persists
 the raw file under `storage/raw_files/`, populates the database, and
 returns an `IngestionResult` with the IDs needed to drive the RAG
-indexer.
+indexer. 
 """
 from __future__ import annotations
 
