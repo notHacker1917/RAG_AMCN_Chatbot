@@ -6,7 +6,7 @@ educational purposes we accept JSON exports with the structure:
 
     {
       "title": "Operating Systems Notebook",
-      "sections": [
+      "sections": [ 
          {"heading": "Process Mgmt", "level": 1,
           "items": [{"text": "...", "tags": ["scheduling"]}, ...]},
          ...
